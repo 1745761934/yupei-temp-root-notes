@@ -1,0 +1,51 @@
+[+] pid=5525 cpu=2
+[+] kernel profile: Xiaomi Pad 8 (yupei) OS4.0.12.0
+[ids] page_alloc=275 page_free=273 pairs=1029
+[base] made=512 best=0xffffff7f80000000 count=484
+[cred] attempt=0 child=5587 R=0xffffff802cf44e40 site_low=0xe4064 recs=1 task=0xffffff882eef2980 task_recs=1
+[+] child=5587 cred=0xffffff802cf44e40 target=0xffffff802cf44e48
+[+] stage fake_cred target=0xffffff882eef31a0 mode=fake attempt=1
+[+] plant1 base=0xffffff7f80000000 slabs=133 pfns=132 recs=4096 kept=4096
+[+] plant1 fake cred off=0xff0 blob=0x1f00 sec=0xffffff8963f45f00
+[slab] pre-exec active=8928 total=8928
+[+] plant1 V=0xffffff8963f44f78 A=0xffffff8963f44ff0 pfn=0x9e3f44 slab=0x9e3f44 slide=0x2ce4a00000 recs=4096 slab_own=31/32 base=0xffffff7f80000000
+[+] plant1 target=5601 etid=5644 zombie code=2 status=9
+[+] plant1 free_seen=0 burst hit=1 after 7ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=fake target=0xffffff882eef31a0
+[+] fake cred A=0xffffff8963f44ff0 selinux_state=0xffffffed66d6a2e0
+[+] stage selinux target=0xffffffed66d6a2d9 mode=zero attempt=1
+[+] plant1 base=0xffffff7f80000000 slabs=133 pfns=123 recs=4096 kept=4096
+[slab] pre-exec active=8928 total=8928
+[+] plant1 V=0xffffff8967fdae70 A=0xffffff8967fdaee8 pfn=0x9e7fda slab=0x9e7fda slide=0x2ce4a00000 recs=4096 slab_own=31/32 base=0xffffff7f80000000
+[+] plant1 target=5749 etid=5794 zombie code=2 status=9
+[+] plant1 free_seen=1 burst hit=1 after 8ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=zero target=0xffffffed66d6a2d9
+[ksu] panic_on_warn=0
+[+] stage fake_uid target=0xffffff8963f44ff8 mode=zero attempt=1
+[+] plant1 base=0xffffff7f80000000 slabs=133 pfns=127 recs=4096 kept=4096
+[slab] pre-exec active=9052 total=9052
+[+] plant1 V=0xffffff8972bed398 A=0xffffff8972bed410 pfn=0x9f2bed slab=0x9f2bec slide=0x2ce4a00000 recs=4096 slab_own=31/32 base=0xffffff7f80000000
+[+] plant1 target=5876 etid=5924 zombie code=2 status=9
+[+] plant1 free_seen=1 burst hit=1 after 3ms
+[+] plant1 reaped status=0x9
+[+] plant1 write mode=zero target=0xffffff8963f44ff8
+[+] cred writes landed, waking child
+[child] woke uid=0 euid=0
+[fake] child uid=0 euid=0; forking worker
+[+] child report uid=0 euid=0 setuid(0)=0 errno=0 resuid=0/0/0
+[ksu] start uid=0 selinux=Permissive
+CapInh:	000001ffffffffff
+CapPrm:	000001ffffffffff
+CapEff:	000001ffffffffff
+CapBnd:	000001ffffffffff
+CapAmb:	000001ffffffffff
+Seccomp:	0
+Seccomp_filters:	0
+[ksu] ksud=/data/app/~~vVU-EfzE6yhTd86R3Cr4hQ==/me.weishu.kernelsu-vqmRKsy2Viy2gO8ws3m1jw==/lib/arm64/libksud.so version=ksud 3.3.2 (uapi: 7)
+[ksu] late-load rc=0
+KSU_LOADED
+[+] child exit status=0
+[!] fake cred page held; reboot to clean -- parking without reap (zombie held)
+[i] terminal signals ignored; safe to close this terminal now
